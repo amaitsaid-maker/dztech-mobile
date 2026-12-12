@@ -108,10 +108,4 @@ dztech-mobile/
 - [ ] Add to cart, change quantity, checkout → order appears in "My orders"
 - [ ] Usable on a phone screen (portrait)
 
-## Screenshots
 
-_Add screenshots from your phone in `screenshots/`:_
-
-| Login | Products | Details | Cart | Orders |
-|---|---|---|---|---|
-| ![](screenshots/login.png) | ![](screenshots/products.png) | ![](screenshots/details.png) | ![](screenshots/cart.png) | ![](screenshots/orders.png) |
