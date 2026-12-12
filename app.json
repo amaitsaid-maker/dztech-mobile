@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "dztech-mobile",
+    "name": "DzTech Store",
     "slug": "dztech-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,14 +11,22 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#F47745",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.mehdi.dztechstore"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-image",
+      "expo-font"
+    ],
+    "scheme": "dztech"
   }
 }
